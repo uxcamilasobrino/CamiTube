@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:00:13Z",
+  "generatedAt": "2026-12-21T03:41:24Z",
   "channels": [
     {
       "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
@@ -45,7 +45,7 @@
   "videos": [
     {
       "videoId": "JG8BFq1ERkw",
-      "title": "Figma for Edu: 3D transform and Motion holiday workshop",
+      "title": "Figma for Edu: Figma Motion + 3D holiday workshop",
       "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
       "channelTitle": "Figma",
       "publishedAt": "2026-12-18T00:00:00Z",
@@ -53,7 +53,7 @@
     },
     {
       "videoId": "Mi7Ljg5rdHo",
-      "title": "The Best Claude Skills for Designers (Tested on a Real Product)",
+      "title": "Give Your AI Agent Senior Designer Taste (3 Free Skills)",
       "channelId": "UC3OkbW0nUSFjKCpjO2_Mj5w",
       "channelTitle": "The Design Project",
       "publishedAt": "2026-12-18T00:00:00Z",
@@ -108,14 +108,6 @@
       "thumb": "https://i.ytimg.com/vi/e0GmIKcOQ7Y/mqdefault.jpg"
     },
     {
-      "videoId": "a4w5jnAMlAA",
-      "title": "A Thank You to My Members as We Close 2026",
-      "channelId": "UC9UUS1lPiLjgy9kOczpXN-g",
-      "channelTitle": "AI Design Professor | Nehmat Gereige",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/a4w5jnAMlAA/mqdefault.jpg"
-    },
-    {
       "videoId": "nX3S6_wGu_Q",
       "title": "Fixed an AI slop website in 5 steps",
       "channelId": "UC_Dq0oUEi7uXhdUX8prunbw",
@@ -124,11 +116,19 @@
       "thumb": "https://i.ytimg.com/vi/nX3S6_wGu_Q/mqdefault.jpg"
     },
     {
+      "videoId": "a4w5jnAMlAA",
+      "title": "A Thank You to My Members as We Close 2026",
+      "channelId": "UC9UUS1lPiLjgy9kOczpXN-g",
+      "channelTitle": "AI Design Professor | Nehmat Gereige",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/a4w5jnAMlAA/mqdefault.jpg"
+    },
+    {
       "videoId": "ZjnmbxmmfPM",
       "title": "Build with full context using Code Layers and Specs",
       "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
       "channelTitle": "Figma",
-      "publishedAt": "2026-12-12T00:00:00Z",
+      "publishedAt": "2026-12-11T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/ZjnmbxmmfPM/mqdefault.jpg"
     },
     {
@@ -141,7 +141,7 @@
     },
     {
       "videoId": "T4PKhhdEsQo",
-      "title": "How to Build an AI-Managed Design System on Top of shadcn/ui",
+      "title": "AI-First Component Libraries for Beginners (Full Tutorial)",
       "channelId": "UC3OkbW0nUSFjKCpjO2_Mj5w",
       "channelTitle": "The Design Project",
       "publishedAt": "2026-12-11T00:00:00Z",
@@ -989,7 +989,7 @@
     },
     {
       "videoId": "j5yRBcPS96I",
-      "title": "Las nuevas métricas del Design System",
+      "title": "The New Design System Metrics",
       "channelId": "UCQ32Fe_6w9H9wRmYfGrmLDQ",
       "channelTitle": "Marta Conde",
       "publishedAt": "2026-10-21T00:00:00Z",
@@ -1237,7 +1237,7 @@
     },
     {
       "videoId": "nVofWAfsE3A",
-      "title": "Consigue feedback de tu Design System sin pedirlo con Supernova",
+      "title": "Get Design System feedback without asking using Supernova",
       "channelId": "UCQ32Fe_6w9H9wRmYfGrmLDQ",
       "channelTitle": "Marta Conde",
       "publishedAt": "2026-09-21T00:00:00Z",
@@ -2629,7 +2629,7 @@
     },
     {
       "videoId": "9c1ZlWBpKrM",
-      "title": "De Figma a código: tokens, documentación e IA con Supernova",
+      "title": "From Figma to Code: Tokens, Documentation, and AI with Supernova",
       "channelId": "UCQ32Fe_6w9H9wRmYfGrmLDQ",
       "channelTitle": "Marta Conde",
       "publishedAt": "2026-06-21T00:00:00Z",
@@ -3189,7 +3189,7 @@
     },
     {
       "videoId": "QFus-6HYvAg",
-      "title": "How to get started with Design Systems?",
+      "title": "¿Cómo empezar de Design Systems?",
       "channelId": "UCQ32Fe_6w9H9wRmYfGrmLDQ",
       "channelTitle": "Marta Conde",
       "publishedAt": "2026-04-21T00:00:00Z",
@@ -3413,7 +3413,7 @@
     },
     {
       "videoId": "5Tb_G7CmF88",
-      "title": "recreo x Alicante con weAAAre - Diseño sin barreras: cuando accesibilidad y estética van de la mano",
+      "title": "recreo x Alicante with weAAAre - Barrier-free design: when accessibility and aesthetics go hand i...",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2026-03-21T00:00:00Z",
@@ -3709,7 +3709,7 @@
     },
     {
       "videoId": "tj8fmjQFQHU",
-      "title": "Cómo crear apps nativas para ChatGPT - Proceso completo, UX/UI, dev, monetización y subida a store",
+      "title": "How to Create Native Apps for ChatGPT - Complete Process, UX/UI, Dev, Monetization, and Store Sub...",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2026-01-21T00:00:00Z",
@@ -3965,7 +3965,7 @@
     },
     {
       "videoId": "WdzKb8ej3k4",
-      "title": "Refresh - Diseñadores que construyen con IA - ¿Nos eleva o nos sustituye?",
+      "title": "Refresh - Designers building with AI - Does it elevate or replace us?",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2025-12-21T00:00:00Z",
@@ -3981,7 +3981,7 @@
     },
     {
       "videoId": "M4MNUvv1dW0",
-      "title": "IA, DevTools y MCPs en Chrome - El diseñador del futuro (en Design Systems)",
+      "title": "AI, DevTools, and MCPs in Chrome - The Designer of the Future (in Design Systems)",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2025-12-21T00:00:00Z",
@@ -4085,7 +4085,7 @@
     },
     {
       "videoId": "Lu5XFFVp7a4",
-      "title": "Config London 2025 de Figma desde dentro",
+      "title": "Figma's Config London 2025 from the inside",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2025-12-21T00:00:00Z",
@@ -4141,7 +4141,7 @@
     },
     {
       "videoId": "TzI-tfa65nQ",
-      "title": "¿Será Paper.design la herramienta que destrone a Figma?",
+      "title": "Will Paper.design be the tool that dethrones Figma?",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2025-12-21T00:00:00Z",
@@ -5165,7 +5165,7 @@
     },
     {
       "videoId": "HqFkqCVBGVY",
-      "title": "The fastest way to apply variables. Turbo Variable",
+      "title": "La manera más rápida  de aplicar variables. Turbo Variable",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-21T00:00:00Z",
@@ -5237,7 +5237,7 @@
     },
     {
       "videoId": "kVGnhq4_pWg",
-      "title": "Control de versiones solo de variables en Figma. Increíble y súper útil.",
+      "title": "Version control specifically for Figma variables. Incredible and super useful.",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-21T00:00:00Z",
@@ -5285,7 +5285,7 @@
     },
     {
       "videoId": "bf9_QeTbMIw",
-      "title": "Will Figma survive? - 😱 Motiff, an AI clone for Design Systems + faster + cheaper...",
+      "title": "¿Podrá sobrevivir Figma? - 😱 Motiff un clon con IA para Design Systems + más rápido + más barato...",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-21T00:00:00Z",
@@ -5301,7 +5301,7 @@
     },
     {
       "videoId": "rxjL3QW3-cM",
-      "title": "Unboxing + configuración de Figma Creator Micro Keyboard - Review",
+      "title": "Unboxing + Figma Creator Micro Keyboard Setup - Review",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-21T00:00:00Z",
@@ -5325,7 +5325,7 @@
     },
     {
       "videoId": "e41RRSMWV8k",
-      "title": "Creando la cover de Figma perfecta - ¿Actualización auto o no?",
+      "title": "Creating the Perfect Figma Cover - Auto-update or not?",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-21T00:00:00Z",
@@ -5349,7 +5349,7 @@
     },
     {
       "videoId": "KSXc3rL9iRg",
-      "title": "Free password protection for your Framer portfolio",
+      "title": "Password protection gratis para tu portfolio en Framer",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-21T00:00:00Z",
@@ -5405,7 +5405,7 @@
     },
     {
       "videoId": "PpQ_JZWsIJ8",
-      "title": "Mastering Focus States in Figma: PRO Tips! 🔥",
+      "title": "Trucos para dominar el focus en Figma ¡Nivel PRO! 🔥",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-21T00:00:00Z",
@@ -5421,7 +5421,7 @@
     },
     {
       "videoId": "OkoLDvnir5g",
-      "title": "Figma's Dev Mode is now a paid feature. Is it worth it? - 💰 Review: price, integrations...",
+      "title": "Dev Mode de Figma ya es de pago. ¿Merece la pena? - 💰 Review: precio, integraciones...",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-21T00:00:00Z",
@@ -6189,7 +6189,7 @@
     },
     {
       "videoId": "qLKOLqWZICk",
-      "title": "🔥 🚀 😱 Documenta y organiza tus variables de Figma en 1 segundo",
+      "title": "🔥 🚀 😱 Document and organize your Figma variables in 1 second",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2023-12-21T00:00:00Z",
@@ -6277,7 +6277,7 @@
     },
     {
       "videoId": "gRlJePT-6cU",
-      "title": "Fixing the \"detach\" bug in Figma color variables",
+      "title": "Solución al bug de \"detach\" en las variables de color en Figma",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2023-12-21T00:00:00Z",
@@ -6309,7 +6309,7 @@
     },
     {
       "videoId": "C1Eajx4xlRg",
-      "title": "Include attachments in Figma (fonts, PDFs, mp4...) and access them from design, handoff, Figjam...",
+      "title": "Incluye archivos adjuntos en Figma (fonts, pdfs, mp4...) y accede desde diseño, handoff, Figjam...",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2023-12-21T00:00:00Z",
@@ -6317,7 +6317,7 @@
     },
     {
       "videoId": "5wCNy-QdFW8",
-      "title": "Clonando webs en 1 minuto con Figma (versión 2023) - html.to.design",
+      "title": "Cloning websites in 1 minute with Figma (version 2023) - html.to.design",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2023-12-21T00:00:00Z",
@@ -7405,7 +7405,7 @@
     },
     {
       "videoId": "BXbCdnuUVGQ",
-      "title": "ClipDrop, magic for your Figma images without needing Photoshop",
+      "title": "ClipDrop, magia en tus imágenes de Figma sin necesidad de Photoshop",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2022-12-21T00:00:00Z",
@@ -7485,7 +7485,7 @@
     },
     {
       "videoId": "fn72EHgQgrA",
-      "title": "Figma Tokens (Video 3/3) How to create styles that Figma doesn't natively allow? Borders, radius...",
+      "title": "Figma Tokens (Vídeo 3/3) ¿Cómo crear estilos que Figma no permite de forma nativa? Bordes, radius...",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2022-12-21T00:00:00Z",
