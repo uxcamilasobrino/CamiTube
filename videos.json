@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:50:27Z",
+  "generatedAt": "2026-12-22T22:42:02Z",
   "channels": [
     {
       "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
@@ -44,11 +44,19 @@
   ],
   "videos": [
     {
+      "videoId": "E36JgiEc7PI",
+      "title": "Layer One Research - ¿Quién influye en lo que consumimos en la era de la IA?",
+      "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
+      "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
+      "publishedAt": "2026-12-22T20:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/E36JgiEc7PI/mqdefault.jpg"
+    },
+    {
       "videoId": "iEw_jwQGr5s",
       "title": "Why people don't trust your beautiful new website",
       "channelId": "UC_Dq0oUEi7uXhdUX8prunbw",
       "channelTitle": "Malewicz",
-      "publishedAt": "2026-12-21T17:00:00Z",
+      "publishedAt": "2026-12-22T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/iEw_jwQGr5s/mqdefault.jpg"
     },
     {
@@ -56,7 +64,7 @@
       "title": "Figma for Edu: 3D transform and Motion holiday workshop",
       "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
       "channelTitle": "Figma",
-      "publishedAt": "2026-12-19T00:00:00Z",
+      "publishedAt": "2026-12-18T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/JG8BFq1ERkw/mqdefault.jpg"
     },
     {
@@ -64,7 +72,7 @@
       "title": "The Best Claude Skills for Designers (Tested on a Real Product)",
       "channelId": "UC3OkbW0nUSFjKCpjO2_Mj5w",
       "channelTitle": "The Design Project",
-      "publishedAt": "2026-12-19T00:00:00Z",
+      "publishedAt": "2026-12-18T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/Mi7Ljg5rdHo/mqdefault.jpg"
     },
     {
@@ -72,7 +80,7 @@
       "title": "How to Build Community Riffs with Code Layers | Figma on Figma",
       "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
       "channelTitle": "Figma",
-      "publishedAt": "2026-12-18T00:00:00Z",
+      "publishedAt": "2026-12-17T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/w2DN3XhUO5w/mqdefault.jpg"
     },
     {
@@ -80,16 +88,8 @@
       "title": "I tested OpenAI's Skydive (and designed in Figma!) and it blew my mind",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/X1mPzD3I5q0/mqdefault.jpg"
-    },
-    {
-      "videoId": "SfyTX9YHFNU",
-      "title": "Designing for Neurodiversity: Neuro-inclusive form patterns",
-      "channelId": "UCLVaU9sKd2vDfbmbQUM5p6g",
-      "channelTitle": "Into Design Systems",
       "publishedAt": "2026-12-17T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/SfyTX9YHFNU/mqdefault.jpg"
+      "thumb": "https://i.ytimg.com/vi/X1mPzD3I5q0/mqdefault.jpg"
     },
     {
       "videoId": "1JFiJnMKF04",
@@ -108,12 +108,12 @@
       "thumb": "https://i.ytimg.com/vi/3Dv_AImeTiE/mqdefault.jpg"
     },
     {
-      "videoId": "nX3S6_wGu_Q",
-      "title": "Fixed an AI website in 5 steps",
-      "channelId": "UC_Dq0oUEi7uXhdUX8prunbw",
-      "channelTitle": "Malewicz",
+      "videoId": "SfyTX9YHFNU",
+      "title": "Designing for Neurodiversity: Neuro-inclusive form patterns",
+      "channelId": "UCLVaU9sKd2vDfbmbQUM5p6g",
+      "channelTitle": "Into Design Systems",
       "publishedAt": "2026-12-16T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/nX3S6_wGu_Q/mqdefault.jpg"
+      "thumb": "https://i.ytimg.com/vi/SfyTX9YHFNU/mqdefault.jpg"
     },
     {
       "videoId": "e0GmIKcOQ7Y",
@@ -132,6 +132,14 @@
       "thumb": "https://i.ytimg.com/vi/a4w5jnAMlAA/mqdefault.jpg"
     },
     {
+      "videoId": "nX3S6_wGu_Q",
+      "title": "Fixed an AI website in 5 steps",
+      "channelId": "UC_Dq0oUEi7uXhdUX8prunbw",
+      "channelTitle": "Malewicz",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/nX3S6_wGu_Q/mqdefault.jpg"
+    },
+    {
       "videoId": "ZjnmbxmmfPM",
       "title": "Build with full context using Code Layers and Specs",
       "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
@@ -144,15 +152,15 @@
       "title": "Figma prototyping updates with the agent, motion play options, and transition variables",
       "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
       "channelTitle": "Figma",
-      "publishedAt": "2026-12-12T00:00:00Z",
+      "publishedAt": "2026-12-11T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/fGh48uaLH3k/mqdefault.jpg"
     },
     {
       "videoId": "T4PKhhdEsQo",
-      "title": "How to Build an AI-Managed Design System on Top of shadcn/ui",
+      "title": "AI-First Component Libraries for Beginners (Full Tutorial)",
       "channelId": "UC3OkbW0nUSFjKCpjO2_Mj5w",
       "channelTitle": "The Design Project",
-      "publishedAt": "2026-12-12T00:00:00Z",
+      "publishedAt": "2026-12-11T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/T4PKhhdEsQo/mqdefault.jpg"
     },
     {
@@ -160,7 +168,7 @@
       "title": "Manage AI credits in Figma",
       "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
       "channelTitle": "Figma",
-      "publishedAt": "2026-12-11T00:00:00Z",
+      "publishedAt": "2026-12-10T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/_rVt6OY0vrw/mqdefault.jpg"
     },
     {
@@ -168,7 +176,7 @@
       "title": "Build AI Agents That Test Your App | Claude Code Crash Course",
       "channelId": "UCBB1ZWZyf0RaKuHgpTjpcug",
       "channelTitle": "UI Collective",
-      "publishedAt": "2026-12-11T00:00:00Z",
+      "publishedAt": "2026-12-10T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/x3YGe8yJ7NE/mqdefault.jpg"
     },
     {
@@ -189,7 +197,7 @@
     },
     {
       "videoId": "W-rpbTb05vE",
-      "title": "Sony Designer Breaks Down How Every Genre Designs Its Album Covers",
+      "title": "Sony Designer Breaks Down The Psychology Behind Album Art",
       "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
       "channelTitle": "Figma",
       "publishedAt": "2026-12-09T00:00:00Z",
@@ -202,14 +210,6 @@
       "channelTitle": "Figma",
       "publishedAt": "2026-12-09T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/nN06-Rq774Y/mqdefault.jpg"
-    },
-    {
-      "videoId": "VsIM11iPErQ",
-      "title": "Stop Prompting. Build Design Agents in Claude Code Instead",
-      "channelId": "UCBB1ZWZyf0RaKuHgpTjpcug",
-      "channelTitle": "UI Collective",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/VsIM11iPErQ/mqdefault.jpg"
     },
     {
       "videoId": "kuwTjc02fog",
@@ -226,6 +226,14 @@
       "channelTitle": "The Design Project",
       "publishedAt": "2026-12-09T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/Gu02PuBWSfE/mqdefault.jpg"
+    },
+    {
+      "videoId": "VsIM11iPErQ",
+      "title": "Stop Prompting. Build Design Agents in Claude Code Instead",
+      "channelId": "UCBB1ZWZyf0RaKuHgpTjpcug",
+      "channelTitle": "UI Collective",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/VsIM11iPErQ/mqdefault.jpg"
     },
     {
       "videoId": "GKOWmRq4XJk",
@@ -252,20 +260,20 @@
       "thumb": "https://i.ytimg.com/vi/uxlYxP9uGHo/mqdefault.jpg"
     },
     {
-      "videoId": "lxzZ2Gbbg6k",
-      "title": "Prototyping for the unknown: design tokens with AI",
-      "channelId": "UCLVaU9sKd2vDfbmbQUM5p6g",
-      "channelTitle": "Into Design Systems",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/lxzZ2Gbbg6k/mqdefault.jpg"
-    },
-    {
       "videoId": "7-krTRzqlew",
       "title": "Supernova Agent vs. MCP: When to use each?",
       "channelId": "UCQ32Fe_6w9H9wRmYfGrmLDQ",
       "channelTitle": "Marta Conde",
       "publishedAt": "2026-11-25T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/7-krTRzqlew/mqdefault.jpg"
+    },
+    {
+      "videoId": "lxzZ2Gbbg6k",
+      "title": "Prototyping for the unknown: design tokens with AI",
+      "channelId": "UCLVaU9sKd2vDfbmbQUM5p6g",
+      "channelTitle": "Into Design Systems",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/lxzZ2Gbbg6k/mqdefault.jpg"
     },
     {
       "videoId": "3WvRF5yn47k",
@@ -484,14 +492,6 @@
       "thumb": "https://i.ytimg.com/vi/dOr3UsOlunY/mqdefault.jpg"
     },
     {
-      "videoId": "eeJ7d0V2ayU",
-      "title": "How to make the most of the Figma agent",
-      "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
-      "channelTitle": "Figma",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/eeJ7d0V2ayU/mqdefault.jpg"
-    },
-    {
       "videoId": "Bhc3CL-cQm0",
       "title": "Give Claude a Senior Designer’s Taste (3 FREE Skills)",
       "channelId": "UCBB1ZWZyf0RaKuHgpTjpcug",
@@ -644,14 +644,6 @@
       "thumb": "https://i.ytimg.com/vi/XIBQ5fpb_28/mqdefault.jpg"
     },
     {
-      "videoId": "IFtq5aRG41M",
-      "title": "From Figma to Storybook: Build Components AI Can Actually Use",
-      "channelId": "UC3OkbW0nUSFjKCpjO2_Mj5w",
-      "channelTitle": "The Design Project",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/IFtq5aRG41M/mqdefault.jpg"
-    },
-    {
       "videoId": "r-ndKlKNRqk",
       "title": "How NY State uses AI with its Design System",
       "channelId": "UCLVaU9sKd2vDfbmbQUM5p6g",
@@ -682,6 +674,14 @@
       "channelTitle": "Malewicz",
       "publishedAt": "2026-11-23T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/uJ3KtEEM66I/mqdefault.jpg"
+    },
+    {
+      "videoId": "eeJ7d0V2ayU",
+      "title": "How to make the most of the Figma agent",
+      "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
+      "channelTitle": "Figma",
+      "publishedAt": "2026-10-23T00:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/eeJ7d0V2ayU/mqdefault.jpg"
     },
     {
       "videoId": "WEJ2cZBT3PA",
@@ -949,7 +949,7 @@
     },
     {
       "videoId": "WlhBQL317uM",
-      "title": "Scaling a Design System with AI using Supernova",
+      "title": "Escalar un Design System con IA a través de Supernova",
       "channelId": "UCQ32Fe_6w9H9wRmYfGrmLDQ",
       "channelTitle": "Marta Conde",
       "publishedAt": "2026-10-23T00:00:00Z",
@@ -962,6 +962,14 @@
       "channelTitle": "Marta Conde",
       "publishedAt": "2026-10-23T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/j5yRBcPS96I/mqdefault.jpg"
+    },
+    {
+      "videoId": "IFtq5aRG41M",
+      "title": "From Figma to Storybook: Build Components AI Can Actually Use",
+      "channelId": "UC3OkbW0nUSFjKCpjO2_Mj5w",
+      "channelTitle": "The Design Project",
+      "publishedAt": "2026-10-23T00:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/IFtq5aRG41M/mqdefault.jpg"
     },
     {
       "videoId": "HjGF-qjqQZo",
@@ -1420,14 +1428,6 @@
       "thumb": "https://i.ytimg.com/vi/1c7Vprgrtio/mqdefault.jpg"
     },
     {
-      "videoId": "OxoV79nv4v0",
-      "title": "Motion for people who are scared of motion software | Figma Motion + agent demo",
-      "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
-      "channelTitle": "Figma",
-      "publishedAt": "2026-08-23T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/OxoV79nv4v0/mqdefault.jpg"
-    },
-    {
       "videoId": "Oo-5AWdQAt8",
       "title": "Use AI Like a Senior Designer (3 Workflows)",
       "channelId": "UCBB1ZWZyf0RaKuHgpTjpcug",
@@ -1554,6 +1554,14 @@
       "channelTitle": "Malewicz",
       "publishedAt": "2026-08-23T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/9nXMEqZH35A/mqdefault.jpg"
+    },
+    {
+      "videoId": "OxoV79nv4v0",
+      "title": "Motion for people who are scared of motion software | Figma Motion + agent demo",
+      "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
+      "channelTitle": "Figma",
+      "publishedAt": "2026-07-23T00:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/OxoV79nv4v0/mqdefault.jpg"
     },
     {
       "videoId": "iaQfU524-l0",
@@ -2476,14 +2484,6 @@
       "thumb": "https://i.ytimg.com/vi/TE6vWNgxlPM/mqdefault.jpg"
     },
     {
-      "videoId": "bzSMEo0J944",
-      "title": "Do more with grid | Figma",
-      "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
-      "channelTitle": "Figma",
-      "publishedAt": "2026-06-23T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/bzSMEo0J944/mqdefault.jpg"
-    },
-    {
       "videoId": "wSoWdZFXHbw",
       "title": "Figma AI Agents: What Works and What Doesn’t",
       "channelId": "UCBB1ZWZyf0RaKuHgpTjpcug",
@@ -2621,7 +2621,7 @@
     },
     {
       "videoId": "9c1ZlWBpKrM",
-      "title": "From Figma to Code: Tokens, Documentation, and AI with Supernova",
+      "title": "De Figma a código: tokens, documentación e IA con Supernova",
       "channelId": "UCQ32Fe_6w9H9wRmYfGrmLDQ",
       "channelTitle": "Marta Conde",
       "publishedAt": "2026-06-23T00:00:00Z",
@@ -2637,7 +2637,7 @@
     },
     {
       "videoId": "ud2569IfT5k",
-      "title": "My new role in Design Systems with AI",
+      "title": "Mi nuevo rol de Design Systems con la IA",
       "channelId": "UCQ32Fe_6w9H9wRmYfGrmLDQ",
       "channelTitle": "Marta Conde",
       "publishedAt": "2026-06-23T00:00:00Z",
@@ -2698,6 +2698,14 @@
       "channelTitle": "Malewicz",
       "publishedAt": "2026-06-23T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/psyw2_j_5jk/mqdefault.jpg"
+    },
+    {
+      "videoId": "bzSMEo0J944",
+      "title": "Do more with grid | Figma",
+      "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
+      "channelTitle": "Figma",
+      "publishedAt": "2026-05-23T00:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/bzSMEo0J944/mqdefault.jpg"
     },
     {
       "videoId": "ow4no_CAyWY",
@@ -2996,14 +3004,6 @@
       "thumb": "https://i.ytimg.com/vi/zatFKQqtmuw/mqdefault.jpg"
     },
     {
-      "videoId": "vUuOlCjP8VY",
-      "title": "Is it AI SLOP or just designers COPE from FEAR?",
-      "channelId": "UC_Dq0oUEi7uXhdUX8prunbw",
-      "channelTitle": "Malewicz",
-      "publishedAt": "2026-05-23T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/vUuOlCjP8VY/mqdefault.jpg"
-    },
-    {
       "videoId": "yigVkI6LM-M",
       "title": "Figma tutorial: How to set up Figma remote MCP server [April 2026]",
       "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
@@ -3244,6 +3244,14 @@
       "thumb": "https://i.ytimg.com/vi/SXigUnIJ5U4/mqdefault.jpg"
     },
     {
+      "videoId": "vUuOlCjP8VY",
+      "title": "Is it AI SLOP or just designers COPE from FEAR?",
+      "channelId": "UC_Dq0oUEi7uXhdUX8prunbw",
+      "channelTitle": "Malewicz",
+      "publishedAt": "2026-04-23T00:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/vUuOlCjP8VY/mqdefault.jpg"
+    },
+    {
       "videoId": "IkspcJdeP3U",
       "title": "Claude Design is NOT what you think",
       "channelId": "UC_Dq0oUEi7uXhdUX8prunbw",
@@ -3421,7 +3429,7 @@
     },
     {
       "videoId": "5Tb_G7CmF88",
-      "title": "recreo x Alicante con weAAAre - Diseño sin barreras: cuando accesibilidad y estética van de la mano",
+      "title": "recreo x Alicante with weAAAre - Barrier-free design: when accessibility and aesthetics go hand i...",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2026-03-23T00:00:00Z",
@@ -3514,14 +3522,6 @@
       "channelTitle": "The Design Project",
       "publishedAt": "2026-03-23T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/SEy1WPjPF3k/mqdefault.jpg"
-    },
-    {
-      "videoId": "fb15DXfu_cE",
-      "title": "Audit Your Codebase & Build a Component Library in a Day (Claude Code Tutorial)",
-      "channelId": "UC3OkbW0nUSFjKCpjO2_Mj5w",
-      "channelTitle": "The Design Project",
-      "publishedAt": "2026-03-23T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/fb15DXfu_cE/mqdefault.jpg"
     },
     {
       "videoId": "DEsxUXlXv5M",
@@ -3620,20 +3620,20 @@
       "thumb": "https://i.ytimg.com/vi/VWmFx_DhbfE/mqdefault.jpg"
     },
     {
-      "videoId": "Ieanl2rmqkg",
-      "title": "Is Figma obsolete? Pencil.dev and MagicPath are changing the game.",
-      "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
-      "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
-      "publishedAt": "2026-02-23T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/Ieanl2rmqkg/mqdefault.jpg"
-    },
-    {
       "videoId": "EbsQp33Rzzg",
       "title": "Everything New in Figma 2026 - Complete Beginner Tutorial to All Features",
       "channelId": "UC9UUS1lPiLjgy9kOczpXN-g",
       "channelTitle": "AI Design Professor | Nehmat Gereige",
       "publishedAt": "2026-02-23T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/EbsQp33Rzzg/mqdefault.jpg"
+    },
+    {
+      "videoId": "fb15DXfu_cE",
+      "title": "Audit Your Codebase & Build a Component Library in a Day (Claude Code Tutorial)",
+      "channelId": "UC3OkbW0nUSFjKCpjO2_Mj5w",
+      "channelTitle": "The Design Project",
+      "publishedAt": "2026-02-23T00:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/fb15DXfu_cE/mqdefault.jpg"
     },
     {
       "videoId": "GJef5BuQ8qQ",
@@ -3708,6 +3708,14 @@
       "thumb": "https://i.ytimg.com/vi/rYzstFEY0t8/mqdefault.jpg"
     },
     {
+      "videoId": "Ieanl2rmqkg",
+      "title": "Is Figma obsolete? Pencil.dev and MagicPath are changing the game.",
+      "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
+      "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
+      "publishedAt": "2026-01-23T00:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/Ieanl2rmqkg/mqdefault.jpg"
+    },
+    {
       "videoId": "1xQnwXSTCXM",
       "title": "Cómo diseñar el portfolio perfecto para 2026 · Criterio, narrativa y algo de IA",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
@@ -3725,7 +3733,7 @@
     },
     {
       "videoId": "m5SZQ5cd6Gc",
-      "title": "Supernova vs. Zeroheight: Which Tool Should You Choose to Document Your Design System?",
+      "title": "Supernova vs Zeroheight: ¿Qué herramienta elegir para documentar tu Design System?",
       "channelId": "UCQ32Fe_6w9H9wRmYfGrmLDQ",
       "channelTitle": "Marta Conde",
       "publishedAt": "2026-01-23T00:00:00Z",
@@ -3973,7 +3981,7 @@
     },
     {
       "videoId": "WdzKb8ej3k4",
-      "title": "Refresh - Designers building with AI - Does it elevate or replace us?",
+      "title": "Refresh - Diseñadores que construyen con IA - ¿Nos eleva o nos sustituye?",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2025-12-23T00:00:00Z",
@@ -3989,7 +3997,7 @@
     },
     {
       "videoId": "M4MNUvv1dW0",
-      "title": "IA, DevTools y MCPs en Chrome - El diseñador del futuro (en Design Systems)",
+      "title": "AI, DevTools, and MCPs in Chrome - The Designer of the Future (in Design Systems)",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2025-12-23T00:00:00Z",
@@ -4029,7 +4037,7 @@
     },
     {
       "videoId": "YsyXMdpILVQ",
-      "title": "La navaja suiza de los MCPs - StormMCP.ai - Diseño con IA",
+      "title": "The Swiss Army Knife of MCPs - StormMCP.ai - AI Design",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2025-12-23T00:00:00Z",
@@ -4541,7 +4549,7 @@
     },
     {
       "videoId": "61UBGsScVTU",
-      "title": "How to Convert Figma Variables into Tokens for Development with Supernova",
+      "title": "Cómo Convertir Variables de Figma en Tokens para Desarrollo con Supernova",
       "channelId": "UCQ32Fe_6w9H9wRmYfGrmLDQ",
       "channelTitle": "Marta Conde",
       "publishedAt": "2025-12-23T00:00:00Z",
@@ -5173,7 +5181,7 @@
     },
     {
       "videoId": "HqFkqCVBGVY",
-      "title": "La manera más rápida  de aplicar variables. Turbo Variable",
+      "title": "The fastest way to apply variables. Turbo Variable",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-23T00:00:00Z",
@@ -5189,7 +5197,7 @@
     },
     {
       "videoId": "oBsNb-wuqso",
-      "title": "Modos de variables infinitos en Figma sin pagar 75€. Más de 40 por Collection ;)",
+      "title": "Infinite variable modes in Figma without paying €75. More than 40 per collection ;)",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-23T00:00:00Z",
@@ -5245,7 +5253,7 @@
     },
     {
       "videoId": "kVGnhq4_pWg",
-      "title": "Control de versiones solo de variables en Figma. Increíble y súper útil.",
+      "title": "Version control specifically for Figma variables. Incredible and super useful.",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-23T00:00:00Z",
@@ -5333,7 +5341,7 @@
     },
     {
       "videoId": "e41RRSMWV8k",
-      "title": "Creando la cover de Figma perfecta - ¿Actualización auto o no?",
+      "title": "Creating the Perfect Figma Cover - Auto-update or not?",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-23T00:00:00Z",
@@ -5429,7 +5437,7 @@
     },
     {
       "videoId": "OkoLDvnir5g",
-      "title": "Figma's Dev Mode is now a paid feature. Is it worth it? - 💰 Review: price, integrations...",
+      "title": "Dev Mode de Figma ya es de pago. ¿Merece la pena? - 💰 Review: precio, integraciones...",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-23T00:00:00Z",
@@ -5453,7 +5461,7 @@
     },
     {
       "videoId": "QSdF7JJ2SPw",
-      "title": "🤖 Cómo usar copilots en Figma, la IA que SÍ revolucionará el diseño en 2024. Buddy + FeedbackWizard",
+      "title": "🤖 How to use copilots in Figma, the AI ​​that WILL revolutionize design in 2024. Buddy + Feedback...",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2024-12-23T00:00:00Z",
@@ -6141,7 +6149,7 @@
     },
     {
       "videoId": "ImOGxWTxK5Q",
-      "title": "💰 Parte 2 - ¿El fin de Figma? Cuánto cue$ta tldraw + ChatGPT. Configuración, dibujando con iPAD. IA",
+      "title": "💰 Part 2 - The end of Figma? How much does tldraw + ChatGPT cost. Setup, drawing with iPad. AI",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2023-12-23T00:00:00Z",
@@ -6309,7 +6317,7 @@
     },
     {
       "videoId": "C1Eajx4xlRg",
-      "title": "Incluye archivos adjuntos en Figma (fonts, pdfs, mp4...) y accede desde diseño, handoff, Figjam...",
+      "title": "Include attachments in Figma (fonts, PDFs, mp4...) and access them from design, handoff, Figjam...",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2023-12-23T00:00:00Z",
@@ -7389,7 +7397,7 @@
     },
     {
       "videoId": "TH41I6iI7LQ",
-      "title": "Apply vertical rhythm (for real) in Figma with leading-trim",
+      "title": "Aplica ritmo vertical (pero de verdad) en Figma con leading-trim",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2022-12-23T00:00:00Z",
@@ -7413,7 +7421,7 @@
     },
     {
       "videoId": "BXbCdnuUVGQ",
-      "title": "ClipDrop, magic for your Figma images without needing Photoshop",
+      "title": "ClipDrop, magia en tus imágenes de Figma sin necesidad de Photoshop",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2022-12-23T00:00:00Z",
@@ -7421,7 +7429,7 @@
     },
     {
       "videoId": "juhU1a2hHjA",
-      "title": "Controla el tamaño de tus componentes en Figma con min/max-width y min/max-height",
+      "title": "Control your component sizes in Figma using min/max-width and min/max-height",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2022-12-23T00:00:00Z",
@@ -7461,7 +7469,7 @@
     },
     {
       "videoId": "56l35vs0T_M",
-      "title": "Novedades Figma Config 2022 - Nuevo autolayout + Components props (Ejemplos)",
+      "title": "Figma Config 2022 News - New Auto Layout + Component Properties (Examples)",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2022-12-23T00:00:00Z",
@@ -7469,7 +7477,7 @@
     },
     {
       "videoId": "WQeJDsBgY1M",
-      "title": "Linting, cómo evitar inconsistencias y errores en tus files y componentes de Figma",
+      "title": "Linting: How to avoid inconsistencies and errors in your Figma files and components",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2022-12-23T00:00:00Z",
@@ -7493,19 +7501,11 @@
     },
     {
       "videoId": "fn72EHgQgrA",
-      "title": "Figma Tokens (Video 3/3) How to create styles that Figma doesn't natively allow? Borders, radius...",
+      "title": "Figma Tokens (Vídeo 3/3) ¿Cómo crear estilos que Figma no permite de forma nativa? Bordes, radius...",
       "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
       "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
       "publishedAt": "2022-12-23T00:00:00Z",
       "thumb": "https://i.ytimg.com/vi/fn72EHgQgrA/mqdefault.jpg"
-    },
-    {
-      "videoId": "9Y88TlZthDs",
-      "title": "Megatokens (Video 2/3) ¿Cómo crear estilos que Figma no permite de forma nativa? Bordes, radius...",
-      "channelId": "UCk5x2DjtQq46lwbA4xBicfQ",
-      "channelTitle": "Raúl Marín - Refresh | The latest, no hype",
-      "publishedAt": "2022-12-23T00:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/9Y88TlZthDs/mqdefault.jpg"
     },
     {
       "videoId": "NYTA5ODFOrQ",
